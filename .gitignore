@@ -1,0 +1,7 @@
+kvstore
+test_runner
+build/
+data/
+*.aof
+*.aof.tmp
+.DS_Store
